@@ -1,25 +1,61 @@
 {
   "app": {
     "elm": {
-      "development": { "debugger": true },
-      "production": { "debugger": false }
+      "development": {
+        "debugger": true
+      },
+      "production": {
+        "debugger": false
+      }
     },
     "env": [],
     "html": {
       "attributes": {
-        "html": { "lang": "en" },
+        "html": {
+          "lang": "en"
+        },
         "head": {}
       },
       "title": "Ken Youens-Clark",
       "meta": [
-        { "charset": "UTF-8" },
-        { "http-equiv": "X-UA-Compatible", "content": "IE=edge" },
-        { "name": "viewport", "content": "width=device-width, initial-scale=1.0" }
+        {
+          "charset": "UTF-8"
+        },
+        {
+          "http-equiv": "X-UA-Compatible",
+          "content": "IE=edge"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1.0"
+        },
+        {
+          "name": "description",
+          "content": "Ken Youens-Clark: software engineer and author of Tiny Python Projects, Mastering Python for Bioinformatics, and Command-Line Rust."
+        }
       ],
       "link": [
         {
+          "rel": "preconnect",
+          "href": "https://fonts.googleapis.com"
+        },
+        {
+          "rel": "preconnect",
+          "href": "https://fonts.gstatic.com",
+          "crossorigin": ""
+        },
+        {
           "rel": "stylesheet",
-          "href": "https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css"
+          "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+        },
+        {
+          "rel": "stylesheet",
+          "href": "/site.css"
+        },
+        {
+          "rel": "icon",
+          "type": "image/png",
+          "href": "/img/logo.png"
         }
       ],
       "script": []
