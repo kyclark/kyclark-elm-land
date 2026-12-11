@@ -143,6 +143,12 @@ software =
       , description = "A Rust rewrite of dxpy, the DNAnexus command-line tool."
       , featured = True
       }
+    , { name = "sql-er"
+      , url = "https://kyclark.github.io/sql-er/"
+      , language = "rust"
+      , description = "Draws entity-relationship diagrams from SQL DDL. A command-line tool, and a web page that runs it in the browser."
+      , featured = False
+      }
     , { name = "Clinical Trials loader"
       , url = "https://github.com/kyclark/ctloader"
       , language = "rust"
@@ -227,9 +233,20 @@ languageName key =
         |> Maybe.withDefault key
 
 
+{-| A project's card. A link to another GitHub Pages site on this domain
+(e.g. sql-er's page) needs `target "_self"`, as in `gameCard`.
+-}
 projectCard : Project -> Html msg
 projectCard p =
-    Html.a [ class "card", href p.url ]
+    Html.a
+        ([ class "card", href p.url ]
+            ++ (if String.startsWith "https://kyclark.github.io/" p.url then
+                    [ target "_self" ]
+
+                else
+                    []
+               )
+        )
         [ Html.div [ class "card-top" ]
             [ Html.b [] [ Html.text p.name ]
             , Html.span [ class "tag" ] [ Html.text (languageName p.language) ]
