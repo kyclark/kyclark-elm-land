@@ -12,7 +12,8 @@ module Components.Content exposing
     )
 
 {-| What the site lists: books, software, and games. Home shows the books
-and `featured`; the Books, Software and Games pages show all of it. A
+and `featured` (sql-er and the games); the Books and Software pages show
+all of the books and software. A
 project's `featured` flag is no longer shown anywhere (Home's Software
 section was removed 2026-12-11).
 -}

@@ -1,23 +1,36 @@
-module Pages.Games exposing (page)
+module Pages.Games exposing (Model, Msg, page)
 
-import Components.Content as Content
-import Components.Header
-import Html
-import Html.Attributes exposing (class)
+{-| The Games page was removed (2026-12-11); the games are in Home's
+Featured section. camr and wordr link here ("More games"), so send old
+links to Home.
+-}
+
+import Dict
+import Effect
+import Page exposing (Page)
+import Route exposing (Route)
 import Route.Path
-import View exposing (View)
+import Shared
 
 
-page : View msg
-page =
-    Components.Header.view
-        { title = "Games"
-        , current = Route.Path.Games
-        , body =
-            [ Html.section [ class "page-head" ]
-                [ Html.h1 [] [ Html.text "Games" ]
-                , Html.p [] [ Html.text "wordr and camr are written in Rust and compiled to WebAssembly; Frogs is written in Elm. All of them play in any browser, phones included." ]
-                ]
-            , Html.div [ class "grid" ] Content.games
-            ]
+type alias Model =
+    ()
+
+
+type alias Msg =
+    ()
+
+
+page : Shared.Model -> Route () -> Page Model Msg
+page _ _ =
+    Page.new
+        { init =
+            \_ ->
+                ( ()
+                , Effect.replaceRoute
+                    { path = Route.Path.Home_, query = Dict.empty, hash = Nothing }
+                )
+        , update = \_ model -> ( model, Effect.none )
+        , subscriptions = \_ -> Sub.none
+        , view = \_ -> { title = "Home", body = [] }
         }

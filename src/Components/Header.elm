@@ -56,7 +56,6 @@ menu =
     , ( Route.Path.Resume, "Resume" )
     , ( Route.Path.Software, "Software" )
     , ( Route.Path.Books, "Books" )
-    , ( Route.Path.Games, "Games" )
     ]
 
 
@@ -64,7 +63,7 @@ navLink : Path -> ( Path, String ) -> Html msg
 navLink current ( path, label ) =
     let
         here =
-            path == current || (path == Route.Path.Games && current == Route.Path.Frogs)
+            path == current
     in
     Html.a
         (Route.Path.href path

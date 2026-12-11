@@ -61,6 +61,6 @@ featured : Html msg
 featured =
     section "featured"
         "Featured"
-        Route.Path.Games
-        "All games"
+        Route.Path.Software
+        "Software"
         [ Html.div [ class "grid two" ] Content.featured ]
