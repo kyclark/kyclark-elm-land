@@ -11,8 +11,10 @@ module Components.Content exposing
     , viewBook
     )
 
-{-| What the site lists: books, software, and games. Home shows some of
-each; the Books, Software and Games pages show all of it.
+{-| What the site lists: books, software, and games. Home shows the books
+and `featured`; the Books, Software and Games pages show all of it. A
+project's `featured` flag is no longer shown anywhere (Home's Software
+section was removed 2026-12-11).
 -}
 
 import Html exposing (Html)

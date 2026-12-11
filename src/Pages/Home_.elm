@@ -13,7 +13,7 @@ page =
     Components.Header.view
         { title = "Home"
         , current = Route.Path.Home_
-        , body = [ hero, books, software, featured ]
+        , body = [ hero, books, featured ]
         }
 
 
@@ -55,20 +55,6 @@ books =
         Route.Path.Books
         "All about the books"
         [ Html.div [ class "books" ] (List.map (Content.viewBook False) Content.books) ]
-
-
-software : Html msg
-software =
-    section "software"
-        "Software"
-        Route.Path.Software
-        "All software, by language"
-        [ Html.div [ class "grid two" ]
-            (Content.software
-                |> List.filter .featured
-                |> List.map Content.projectCard
-            )
-        ]
 
 
 featured : Html msg
