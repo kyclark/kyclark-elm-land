@@ -47,7 +47,7 @@ books =
       , code = "https://github.com/kyclark/command-line-rust"
       }
     , { title = "Mastering Python for Bioinformatics"
-      , url = "https://www.oreilly.com/library/view/mastering-python-for/9781098100872/"
+      , url = "https://py4bfx.com/"
       , cover = "/img/biofx_python.jpg"
       , publisher = "O'Reilly, 2021"
       , short = "Small functions, tests and types, through Rosalind challenges."
