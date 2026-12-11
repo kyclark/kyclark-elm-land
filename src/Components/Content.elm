@@ -33,6 +33,7 @@ type alias Book =
     , short : String
     , long : String
     , code : String
+    , buy : String
     }
 
 
@@ -45,6 +46,7 @@ books =
       , short = "Learn Rust by rewriting common Unix command-line programs."
       , long = "A beginner book for Rust where the reader reimplements common Unix command-line programs."
       , code = "https://github.com/kyclark/command-line-rust"
+      , buy = "https://www.amazon.com/Command-Line-Rust-Project-Based-Primer-Writing/dp/1098109430"
       }
     , { title = "Mastering Python for Bioinformatics"
       , url = "https://py4bfx.com/"
@@ -53,6 +55,7 @@ books =
       , short = "Small functions, tests and types, through Rosalind challenges."
       , long = "An intermediate text that stresses how to write Python using small functions, tests, and types by creating solutions to problems from the rosalind.info bioinformatics challenges."
       , code = "https://github.com/kyclark/biofx_python"
+      , buy = "https://www.amazon.com/Mastering-Python-Bioinformatics-Documented-Computing-ebook/dp/B0949QP5VJ"
       }
     , { title = "Tiny Python Projects"
       , url = "http://tinypythonprojects.com"
@@ -61,6 +64,7 @@ books =
       , short = "Short command-line programs that must pass a provided test suite."
       , long = "An introductory textbook for Python where the reader writes short, command-line programs that must satisfy a provided test suite."
       , code = "https://github.com/kyclark/tiny_python_projects"
+      , buy = "https://www.amazon.com/Tiny-Python-Projects-testing-puzzles-ebook/dp/B09781TPXB"
       }
     ]
 
@@ -91,7 +95,11 @@ viewBook large book =
                         book.short
                     )
                 ]
-            , Html.a [ href book.code, class "desc" ] [ Html.text "Code on GitHub" ]
+            , Html.span [ class "desc" ]
+                [ Html.a [ href book.buy ] [ Html.text "Buy" ]
+                , Html.text " · "
+                , Html.a [ href book.code ] [ Html.text "Code on GitHub" ]
+                ]
             ]
         ]
 
