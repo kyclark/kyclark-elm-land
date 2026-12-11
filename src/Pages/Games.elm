@@ -16,7 +16,7 @@ page =
         , body =
             [ Html.section [ class "page-head" ]
                 [ Html.h1 [] [ Html.text "Games" ]
-                , Html.p [] [ Html.text "Wordr and camr are written in Rust and compiled to WebAssembly; Frogs is written in Elm. All of them play in any browser, phones included." ]
+                , Html.p [] [ Html.text "wordr and camr are written in Rust and compiled to WebAssembly; Frogs is written in Elm. All of them play in any browser, phones included." ]
                 ]
             , Html.div [ class "grid" ] Content.games
             ]

@@ -13,7 +13,7 @@ page =
     Components.Header.view
         { title = "Home"
         , current = Route.Path.Home_
-        , body = [ hero, books, software, games ]
+        , body = [ hero, books, software, featured ]
         }
 
 
@@ -71,10 +71,10 @@ software =
         ]
 
 
-games : Html msg
-games =
-    section "games"
-        "Games"
+featured : Html msg
+featured =
+    section "featured"
+        "Featured"
         Route.Path.Games
         "All games"
-        [ Html.div [ class "grid" ] Content.games ]
+        [ Html.div [ class "grid two" ] Content.featured ]

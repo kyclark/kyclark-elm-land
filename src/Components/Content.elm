@@ -2,6 +2,7 @@ module Components.Content exposing
     ( Book
     , Project
     , books
+    , featured
     , gameCard
     , games
     , languages
@@ -259,7 +260,7 @@ projectCard p =
 -- GAMES
 
 
-{-| A game's card. Wordr and camr are separate GitHub Pages sites on this
+{-| A game's card. wordr and camr are separate GitHub Pages sites on this
 domain: `target "_self"` makes the browser load them, instead of the Elm
 router looking for a page of its own. Frogs is a page of this site.
 -}
@@ -280,12 +281,28 @@ gameCard g =
         ]
 
 
+{-| What Home highlights: sql-er's web page, then the games
+-}
+featured : List (Html msg)
+featured =
+    gameCard
+        { name = "sql-er"
+        , url = "https://kyclark.github.io/sql-er/"
+        , description = "Paste SQL CREATE TABLE statements and get an entity-relationship diagram, drawn in your browser. Also a command-line tool."
+        , mark =
+            Html.div [ class "mark", attribute "aria-hidden" "true" ]
+                [ tile "#0B6BCB" "5px", tile "#D5D8DD" "13px", tile "#0B6BCB" "5px" ]
+        , external = True
+        }
+        :: games
+
+
 {-| The games, with a small mark drawn for each
 -}
 games : List (Html msg)
 games =
     [ gameCard
-        { name = "Wordr"
+        { name = "wordr"
         , url = "https://kyclark.github.io/wordr/"
         , description = "Guess the word: a daily word and unlimited practice, four to seven letters. Add it to an iPhone's home screen to keep it with your apps."
         , mark =
