@@ -59,7 +59,7 @@ books =
       , buy = "https://www.amazon.com/Mastering-Python-Bioinformatics-Documented-Computing-ebook/dp/B0949QP5VJ"
       }
     , { title = "Tiny Python Projects"
-      , url = "http://tinypythonprojects.com"
+      , url = "https://tinypythonprojects.com/"
       , cover = "/img/tpp-cover.jpg"
       , publisher = "Manning, 2020"
       , short = "Short command-line programs that must pass a provided test suite."
