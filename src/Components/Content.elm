@@ -132,7 +132,7 @@ software =
       , featured = True
       }
     , { name = "SCULU"
-      , url = "https://github.com/TravisWheelerLab/sculu-rs"
+      , url = "https://github.com/TravisWheelerLab/sculu"
       , language = "rust"
       , description = "A workflow that repeatedly merges protein subfamilies to create reliably distinctive consensus sequences."
       , featured = True

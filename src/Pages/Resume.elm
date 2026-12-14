@@ -85,22 +85,38 @@ experience =
                 , at = "University of Arizona · Lab of Dr. Travis Wheeler, College of Pharmacy"
                 , points =
                     [ [ link "https://github.com/TravisWheelerLab/sufr" "Sufr"
-                      , Html.text ": Rust program for fast, parallel construction and searching of suffix arrays, including support for fully sorted suffixes or partially sorted via maximum query length or spaced seeds."
+                      , Html.text ": Rust program for fast, parallel construction and searching of suffix arrays, including support for fully sorted suffixes or partially sorted via maximum query length or spaced seeds. Published on "
+                      , link "https://crates.io/crates/sufr" "crates.io"
+                      , Html.text " (21,000+ downloads)."
                       ]
-                    , [ link "https://github.com/TravisWheelerLab/sculu-rs" "SCULU"
-                      , Html.text ": Rust workflow to repeatedly merge protein subfamilies to create reliably distinctive consensi sequences."
+                    , [ link "https://github.com/TravisWheelerLab/sculu" "SCULU"
+                      , Html.text ": Rust reimplementation of Subfamily Clustering Using Label Uncertainty, extended from DNA to proteins, that repeatedly merges subfamilies to create reliably distinctive consensus sequences. Also wrote a "
+                      , link "https://github.com/TravisWheelerLab/sculu-nf" "Nextflow version"
+                      , Html.text " to run it on distributed systems."
                       ]
                     , [ link "https://github.com/TravisWheelerLab/tallyman" "Tallyman"
                       , Html.text ": Rust program for extremely fast counting of sequences for "
                       , link "https://github.com/TravisWheelerLab/NEAR" "NEAR"
                       , Html.text " (neural embeddings for amino acid relationships)."
                       ]
+                    , [ link "https://hvpcapture.org" "hvpcapture.org"
+                      , Html.text ": Built a site to browse and search the targets of the Human Virome Program hybrid capture panel: a Rust loader into SQLite, a read-only JSON API (axum), and an Elm Land front end."
+                      ]
                     , [ link "https://mdrepo.org" "MDRepo.org"
                       , Html.text ": Initiated Elm rewrite of React user interface; updated Django backend and file processing."
                       ]
-                    , [ Html.text "WIP: Initiated Elm rewrite of React user interface for "
-                      , link "https://pandb.org" "Precision Aging Network"
-                      , Html.text "."
+                    , [ link "https://github.com/TravisWheelerLab/face" "face"
+                      , Html.text ": Python extension written in Rust (maturin) for processing FAISS hits."
+                      ]
+                    , [ Html.text "Smaller Rust tools for the lab, including "
+                      , link "https://github.com/TravisWheelerLab/stk2fasta" "stk2fasta"
+                      , Html.text " (split Stockholm alignments into FASTA) and "
+                      , link "https://github.com/kyclark/seqr" "seqr"
+                      , Html.text " (a FASTA/FASTQ toolkit)."
+                      ]
+                    , [ Html.text "Co-author of "
+                      , Html.i [] [ Html.text "Alternatively Spliced Dual-Coding Regions Contribute to the Human Gene Regulatory Program" ]
+                      , Html.text " (2026)."
                       ]
                     , [ Html.text "Created weekly meetings to teach coding best practices and testing to students and junior developers." ]
                     ]
@@ -129,7 +145,11 @@ experience =
                 , role = "Adjunct Lecturer"
                 , at = "University of Arizona · Biosystems Engineering Department"
                 , points =
-                    [ [ Html.text "Created introductory programming material (published as Tiny Python Projects) and led classroom instruction for undergraduate and graduate students." ] ]
+                    [ [ Html.text "Created introductory programming material (published as "
+                      , Html.a [ Route.Path.href Route.Path.Books ] [ Html.text "Tiny Python Projects" ]
+                      , Html.text ") and led classroom instruction for undergraduate and graduate students."
+                      ]
+                    ]
                 }
             , job
                 { when = "August 2020 to December 2021"
