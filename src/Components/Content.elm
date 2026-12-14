@@ -143,6 +143,12 @@ software =
       , description = "Extremely fast counting of sequences for NEAR (neural embeddings for amino acid relationships)."
       , featured = False
       }
+    , { name = "seqr"
+      , url = "https://github.com/kyclark/seqr"
+      , language = "rust"
+      , description = "A FASTA/FASTQ toolkit: count, headers, stats (N50, quartiles, GC%), length and ID filters, and regex search of headers, sequences, or qualities, on both strands and with IUPAC codes."
+      , featured = False
+      }
     , { name = "Command-Line Rust"
       , url = "https://github.com/kyclark/command-line-rust"
       , language = "rust"
